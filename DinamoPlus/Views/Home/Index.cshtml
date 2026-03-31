@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Üretim Operasyon Bildirimleri";
+}
+
+<div class="text-center mt-5">
+    <h2>Üretim ve Duruş Hesaplama</h2>
+    <p>Tablo 1 ve Tablo 2'deki verileri hesaplayarak Tablo 3 çıktısını oluşturmak için butona tıklayın.</p>
+
+    <form asp-action="Hesapla" asp-controller="Home" method="post">
+        <button type="submit" class="btn btn-primary btn-lg mt-3">Verileri Hesapla ve Tabloyu Oluştur</button>
+    </form>
+</div>

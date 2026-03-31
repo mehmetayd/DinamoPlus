@@ -1,0 +1,36 @@
+﻿@model List<DinamoPlus.Models.Kayit>
+@{
+    ViewData["Title"] = "Tablo 3 Çıktısı";
+}
+
+<div class="container mt-4">
+    <h3 class="mb-3 text-center">Tablo 3) Üretim Operasyon Bildirimleri</h3>
+    <table class="table table-bordered table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Kayıt No</th>
+                <th>Başlangıç</th>
+                <th>Bitiş</th>
+                <th>Toplam Süre (Saat)</th>
+                <th>Statü</th>
+                <th>Duruş Nedeni</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.KayitNo</td>
+                    <td>@item.Baslangic.ToString("dd.MM.yyyy HH:mm")</td>
+                    <td>@item.Bitis.ToString("dd.MM.yyyy HH:mm")</td>
+                    <td>@item.ToplamSure</td>
+                    <td>@item.Statu</td>
+                    <td>@item.DurusNedeni</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <div class="text-center">
+        <a href="/" class="btn btn-secondary mt-3">Geri Dön</a>
+    </div>
+</div>
